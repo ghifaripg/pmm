@@ -9,7 +9,6 @@
     <title>Register User</title>
 
     <!-- Canonical SEO -->
-    <link rel="canonical" href="https://www.creative-tim.com/product/impact-design-system" />
     <link rel="stylesheet" href="{{ asset('assets/css/dashboard.css') }}" type="text/css">
 
     <!-- Favicon -->

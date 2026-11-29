@@ -16,24 +16,29 @@ class LoginController extends Controller
 
     public function login(Request $request)
     {
-    $credentials = $request->validate([
-        'username' => 'required',
-        'password' => 'required'
-    ]);
+        $credentials = $request->validate([
+            'username' => ['required', 'string'],
+            'password' => ['required', 'string'],
+        ]);
 
-    $user = User::where('username', $credentials['username'])->first();
+        $user = User::where('username', $credentials['username'])->first();
 
-    if (!$user || !Hash::check($credentials['password'], $user->password)) {
-        return redirect()->back()->with('error', 'Username atau password salah');
+        if (!$user || !Hash::check($credentials['password'], $user->password)) {
+            return back()->with('error', 'Username atau password salah');
+        }
+
+        Auth::login($user);
+        $request->session()->regenerate();
+
+        return redirect()->intended('/dashboard')->with('success', 'Login Berhasil!');
     }
 
-    Auth::login($user);
-    return redirect('/dashboard')->with('success', 'Login Berhasil!');
-    }
-
-    public function logout()
+    public function logout(Request $request)
     {
         Auth::logout();
+        $request->session()->invalidate();
+        $request->session()->regenerateToken();
+
         return redirect('/')->with('success', 'Log out Berhasil');
     }
 }

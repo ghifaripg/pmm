@@ -4,7 +4,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <title>Performance Management KSP</title>
+    <title>Performance Management</title>
 
     <!-- Favicon -->
     <link rel="apple-touch-icon" sizes="120x120" href="{{ asset('assets/img/apple-touch-icon.png') }}">
@@ -12,8 +12,6 @@
     <link rel="icon" type="image/png" sizes="16x16" href="{{ asset('assets/img/favicon-16x16.png') }}">
     <link rel="shortcut icon" href="{{ asset('assets/img/favicon.ico') }}">
 
-    <!-- Canonical SEO -->
-    <link rel="canonical" href="https://www.creative-tim.com/product/impact-design-system" />
     <link rel="stylesheet" href="{{ asset('assets/css/dashboard.css') }}" type="text/css">
 
     <!-- Fonts -->
@@ -37,7 +35,7 @@
                 <div class="header-body text-center mb-7">
                     <div class="row justify-content-center">
                         <div class="col-xl-5 col-lg-6 col-md-2 px-5">
-                            <h1 class="text-white">Welcome!</h1>
+                            <h1 class="text-white">Performance Management</h1>
                         </div>
                     </div>
                 </div>
@@ -58,7 +56,7 @@
                             <form method="POST" action="/" class="mt-4">
                                 @csrf
                                 <div class="form-group mb-3">
-                                    <label for="Email">Username</label>
+                                            <label for="username">Username</label>
                                     <div class="input-group input-group-merge input-group-alternative">
                                         <div class="input-group-prepend">
                                             <span class="input-group-text"><i class="ni ni-email-83"></i></span>
@@ -68,7 +66,7 @@
                                     </div>
                                 </div>
                                 <div class="form-group">
-                                    <label for="Password">Password</label>
+                                        <label for="password">Password</label>
                                     <div class="input-group input-group-merge input-group-alternative">
                                         <div class="input-group-prepend">
                                             <span class="input-group-text"><i class="ni ni-lock-circle-open"></i></span>
@@ -110,7 +108,7 @@
             Swal.fire({
                 icon: 'error',
                 title: 'Login Gagal',
-                text: '{{ session('error') }}',
+                text: @json(session('error')),
                 toast: true,
                 position: 'top-end',
                 showConfirmButton: false,
@@ -123,7 +121,7 @@
             Swal.fire({
                 icon: 'success',
                 title: 'Login Berhasil',
-                text: '{{ session('success') }}',
+                text: @json(session('success')),
                 toast: true,
                 position: 'top-end',
                 showConfirmButton: false,

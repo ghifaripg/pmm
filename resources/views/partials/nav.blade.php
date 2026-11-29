@@ -4,8 +4,8 @@
     <div class="scrollbar-inner">
         <!-- Brand -->
         <div class="sidenav-header  d-flex  align-items-center">
-            <a class="navbar-brand" href="/dashboard ">
-                <img src="{{ asset('assets/img/logo.webp') }}" height="40" class="navbar-brand-img" alt="...">
+            <a class="navbar-brand font-weight-bold" href="/dashboard">
+                PM Demo
             </a>
             <div class=" ml-auto ">
                 <!-- Sidenav toggler -->

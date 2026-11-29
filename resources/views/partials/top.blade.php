@@ -1,8 +1,8 @@
 <nav class="navbar navbar-top navbar-expand navbar-dark bg-primary border-bottom">
     <div class="container-fluid">
         <div class="collapse navbar-collapse" id="navbarSupportedContent">
-            <a class="" href="/dashboard ">
-                <img src="{{ asset('assets/img/logo_putih.png') }}" width="185" alt="...">
+            <a class="text-white font-weight-bold" href="/dashboard">
+                Performance Management Demo
             </a>
             <!-- Navbar links -->
             <ul class="navbar-nav align-items-center  ml-md-auto ">

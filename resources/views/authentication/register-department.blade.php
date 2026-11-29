@@ -8,7 +8,6 @@
     <meta name="author" content="Creative Tim">
     <title>Register Departemen</title>
 
-    <link rel="canonical" href="https://www.creative-tim.com/product/impact-design-system" />
     <link rel="stylesheet" href="{{ asset('assets/css/dashboard.css') }}" type="text/css">
 
     <link rel="apple-touch-icon" sizes="120x120" href="{{ asset('assets/img/apple-touch-icon.png') }}">

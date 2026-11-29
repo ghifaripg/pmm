@@ -6,13 +6,10 @@
 
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <meta name="description" content="Start your development with a Dashboard for Bootstrap 4.">
-    <meta name="author" content="Creative Tim">
-    <title>@yield('title', 'Dashboard')</title>
+    <meta name="description" content="Performance management portfolio demo.">
+    <title>@yield('title', 'Performance Management Demo')</title>
     <link rel="stylesheet" href="{{ asset('assets/css/dashboard.css') }}" type="text/css">
 
-    <!-- Canonical SEO -->
-    <link rel="canonical" href="https://www.creative-tim.com/product/impact-design-system" />
 
     <!-- Favicon -->
     <link rel="apple-touch-icon" sizes="120x120" href="{{ asset('assets/img/apple-touch-icon.png') }}">
@@ -43,7 +40,6 @@
 
     @yield('content')
 
-    <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
     <!-- Argon Scripts -->
     <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
     <!-- Core -->
@@ -55,8 +51,6 @@
     <!-- Optional JS -->
     <script src="{{ asset('assets/vendor/chart.js/dist/Chart.min.js') }}"></script>
     <script src="{{ asset('assets/vendor/chart.js/dist/Chart.extension.js') }}"></script>
-    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
-    <!-- Chart JS -->
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
     <!-- Argon JS -->
     <script src="{{ asset('assets/js/dashboard.js?v=1.2.0') }}"></script>
